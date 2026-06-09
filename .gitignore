@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# OS / cruft
+.DS_Store
+
+# Sensitive business data — never commit
+*.xlsx
+
+# Internal working material / large reference captures (not part of the site)
+temporary screenshots/
+ref_slices/
+screencapture-*.png
+screencapture-*.pdf
+
+# Scraped reference material (not site assets)
+brand_assets/*Google Search*
